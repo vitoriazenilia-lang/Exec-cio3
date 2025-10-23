@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Atividade3</string>
+    <string name="s_ries">Séries</string>
+    <string name="filmes">Filmes</string>
+    <string name="minha_lista">Minha Lista</string>
+    <string name="supera_o">Superação</string>
+    <string name="amor">Amor</string>
+    <string name="esperan_a">Esperança</string>
+    <string name="assistir">Assistir</string>
+    <string name="btminha_lista">MINHA LISTA</string>
+    <string name="detalhes">DETALHES</string>
+    <string name="lan_amento">Lançamento</string>
+</resources>

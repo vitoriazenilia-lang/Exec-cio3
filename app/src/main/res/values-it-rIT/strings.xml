@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Atividade3</string>
+    <string name="s_ries">Serie</string>
+    <string name="filmes">Film</string>
+    <string name="minha_lista">Mia lista</string>
+    <string name="supera_o">Superamento</string>
+    <string name="amor">Amore</string>
+    <string name="esperan_a">Speranza</string>
+    <string name="btminha_lista">MIA LISTA</string>
+    <string name="detalhes">DETTAGLI</string>
+    <string name="lan_amento">Uscita</string>
+    <string name="assistir">Guarda</string>
+</resources>
